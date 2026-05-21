@@ -16,4 +16,4 @@ This project is created for internship assessment purposes.
 
 ## Deployment
 
-Hosted using Vercel / Netlify / GitHub Pages
+Hosted using Vercel
